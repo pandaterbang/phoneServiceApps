@@ -1,8 +1,4 @@
-import { supabase_execute_sql } from '@/lib/supabase/server'
-
 export default async function DebugPage() {
-  const supabase = await supabase_execute_sql()
-  
   return (
     <div className="p-8">
       <h1 className="text-2xl font-bold mb-4">Data berhasil disimpan ke database!</h1>
